@@ -1,0 +1,87 @@
+=== ORIGINAL BLOCKCHAIN ===
+
+Block: 0
+Timestamp: 1797687345.147469
+Data: Genesis Block
+Previous Hash: 0
+Nonce: 0
+Hash: f4c02108a1510e7397498670e18b028d22559732877085cfd721d73c525b1b8f
+
+Block: 1
+Timestamp: 1797687345.147563
+Data: T1-001|RAA101A|20000
+Previous Hash: f4c02108a1510e7397498670e18b028d22559732877085cfd721d73c525b1b8f
+Nonce: 0
+Hash: 7219eaa03cf1c6d27404e0941868ee696ed5317468e6593fe2414d854b7ccdf7
+
+Block: 2
+Timestamp: 1797687345.147593
+Data: T1-002|RAA102A|25000
+Previous Hash: 7219eaa03cf1c6d27404e0941868ee696ed5317468e6593fe2414d854b7ccdf7
+Nonce: 0
+Hash: 94263db095dd0a0e0a9770179ca08aa7edafea6446d0cb2c5598c4e9cf0e01f1
+
+Block: 3
+Timestamp: 1797687345.1476102
+Data: T1-003|RAA103A|18000
+Previous Hash: 94263db095dd0a0e0a9770179ca08aa7edafea6446d0cb2c5598c4e9cf0e01f1
+Nonce: 0
+Hash: 7793b9fdaa08ade0b4e1757d28ac9c413eb1f105c134f2c6a591e99a7d985b27
+
+=== BLOCKCHAIN VALIDATION ===
+Valid chain: True
+
+=== TAMPER ANALYSIS ===
+Original data: T1-002|RAA102A|25000
+Modified data: T1-002|RAA102A|26000
+Valid chain after tampering: False
+
+=== PROOF OF WORK ===
+
+Difficulty: 3
+Nonce: 1773
+Hash: 0003f8dbd2fd6b6d7fb3e516e129c19cc447879c0a03dd42c84938dab7eb4324
+Mining time: 0.014421 seconds
+
+Difficulty: 4
+Nonce: 82670
+Hash: 00001ab5805f1e5c23fa99cf444b5489fcaefa22f2806a34ec38046ef0f1da9c
+Mining time: 0.728592 seconds
+
+Difficulty: 5
+Nonce: 1129072
+Hash: 000005fcccb2bf1cf050c6c3a3d38e8695165d7761d10363d02e4d30fff4804e
+Mining time: 9.506938 seconds
+
+=== MERKLE ROOT EXTENSION ===
+Merkle Root: ad511401b65ef60398f90a3ac7310441488a8a28e513600eb99a5c656d33b3e2
+
+Block: 0
+Timestamp: 1797687355.398098
+Data: Genesis Block
+Previous Hash: 0
+Nonce: 0
+Hash: e9d1f3ea8867de831e1d899ab82721914464b462e048aaa9922c4bcf9be68a53
+
+Block: 1
+Timestamp: 1797687355.398135
+Data: {'batch': 1, 'transactions': ['T1-001|RAA101A|20000', 'T1-002|RAA102A|25000', 'T1-003|RAA103A|18000', 'T1-004|RAA104A|30000'], 'merkleRoot': 'ad511401b65ef60398f90a3ac7310441488a8a28e513600eb99a5c656d33b3e2'}
+Previous Hash: e9d1f3ea8867de831e1d899ab82721914464b462e048aaa9922c4bcf9be68a53
+Nonce: 0
+Hash: b8db4ee0866586800ec8f5576e47e0ffd98e264038a8affc2f4e2cc37dbc1d0a
+
+Block: 2
+Timestamp: 1797687355.398175
+Data: {'batch': 2, 'transactions': ['T1-001|RAA101A|20000', 'T1-002|RAA102A|25000', 'T1-003|RAA103A|18000', 'T1-004|RAA104A|30000'], 'merkleRoot': 'ad511401b65ef60398f90a3ac7310441488a8a28e513600eb99a5c656d33b3e2'}
+Previous Hash: b8db4ee0866586800ec8f5576e47e0ffd98e264038a8affc2f4e2cc37dbc1d0a
+Nonce: 0
+Hash: 2c7b31af7471cbb8d126ba773cff531f742912b99a109c33f3413b4e4cc14573
+
+Block: 3
+Timestamp: 1797687355.3982038
+Data: {'batch': 3, 'transactions': ['T1-001|RAA101A|20000', 'T1-002|RAA102A|25000', 'T1-003|RAA103A|18000', 'T1-004|RAA104A|30000'], 'merkleRoot': 'ad511401b65ef60398f90a3ac7310441488a8a28e513600eb99a5c656d33b3e2'}
+Previous Hash: 2c7b31af7471cbb8d126ba773cff531f742912b99a109c33f3413b4e4cc14573
+Nonce: 0
+Hash: 2617a43aea37a7c21ef724cef02d721b4c5643cffeb817884cab388415f35345
+
+Merkle blockchain valid: True
